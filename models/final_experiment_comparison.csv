@@ -1,0 +1,10 @@
+Experiment,Task,Evaluation,Accuracy (%),Balanced Accuracy (%),Conclusion
+CNN V2,4-class classification,Validation,24.93,,Near random 4-class performance
+JPEG DCT Histogram,4-class classification,Validation,21.25,,No reliable class separation
+JPEG Co-occurrence,4-class classification,Validation,21.25,21.25,Poor classification performance
+Selected-frequency Co-occurrence,4-class classification,Validation,26.25,26.25,"Slightly above chance, but unreliable"
+Joint Directional Co-occurrence,4-class classification,Validation,22.5,22.5,No reliable class separation
+JPEG Co-occurrence,4-class classification,5-fold GroupKFold,,27.5,Poor generalisation across source groups
+Joint Co-occurrence,Cover vs Stego,5-fold GroupKFold,75.0,50.0,Predicted all samples as Stego
+Residual Standard Deviation,Cover vs JMiPOD,5-fold GroupKFold,50.62,50.62,No meaningful binary discrimination
+Residual Histogram,Cover vs Stego,5-fold GroupKFold,75.0,50.0,Predicted all samples as Stego
